@@ -37,7 +37,3 @@ https://github.com/Shreyash1122/Python-MongoDB-Todo-List
 - **Question 4:** Python application logic, menu-driven program, input validation and error handling.
 - **Question 5:** MongoDB database and collection, including create, read, update and delete operations using PyMongo.
 
-## Notes
-
-- The practical project source code is available in the individual repositories linked above.
-- The student-score task uses a local Flask API created for demonstration because an external student-score API was not supplied.
